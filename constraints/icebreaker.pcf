@@ -1,0 +1,15 @@
+# Example pin constraint file for IceBreaker / similar iCE40 board
+# Adjust pins to match your board. This is only a template.
+
+# Clock (example for 12 MHz on some boards)
+set_io clk 12
+
+# LEDs (example mappings — replace with actual pins for your board)
+set_io led0  31
+set_io led1  30
+set_io led2  29
+set_io led3  28
+set_io led4  27
+set_io led5  26
+set_io led6  25
+set_io led7  24
